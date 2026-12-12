@@ -1,8 +1,8 @@
 # cad2gdml
 
-> **Unofficial project.** Not affiliated with, endorsed, sponsored or approved by the developers or rights holders of the products mentioned here (Geant4, BecqMoni, Blender). Their names are used only to identify compatibility.
+> **Unofficial project.** Not affiliated with, endorsed, sponsored or approved by the developers or rights holders of the products mentioned here (Geant4, BecqMoni, Blender, Open CASCADE, Python). Their names are used only to identify compatibility.
 >
-> **Неофициальный проект.** Не связан с разработчиками и правообладателями упомянутых продуктов (Geant4, BecqMoni, Blender), не одобрен и не спонсирован ими. Названия используются только для указания совместимости.
+> **Неофициальный проект.** Не связан с разработчиками и правообладателями упомянутых продуктов (Geant4, BecqMoni, Blender, Open CASCADE, Python), не одобрен и не спонсирован ими. Названия используются только для указания совместимости.
 
 Конвертер CAD/сеток (STL, 3MF, OBJ, STEP, Blender, GDML) в GDML для Geant4 и BecqMoni: пишет `output.gdml`, эскиз сечения `output.png` и описание `output.report.txt`.
 Лицензия MIT. Статус: тестовая сборка v0.14 (проверка пересечений тел `W_OVERLAP`/`W_INSIDE`, см. «Подготовка модели»). До этого v0.13 (вход GDML: тела `box`, `tube`, `polycone`, иерархия объёмов и вещества из файла; в просмотре сечение закрыто сплошным срезом; плотности NIST-веществ в окне; см. «GDML»). До этого v0.12: кнопки «Заменить…» и «Своё вещество…», STEP проверен на CAD-файле, см. «STEP». Контур GEANT4 загрузил GDML сцены `atom_nano5_labr_v8` парсером Geant4: остались 8 предупреждений (вырожденные грани и «wrong orientation» у торцевых пластин, корпуса и отражателя); влияние на транспорт частиц не проверено.
