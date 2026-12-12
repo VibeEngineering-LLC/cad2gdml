@@ -3,6 +3,7 @@ obj/
 work/
 *.rejected.txt
 tools/ocpenv/
+docs/
 dist/*.zip
 dist/cad2gdml-v0.[4-9]*/
 dist/
